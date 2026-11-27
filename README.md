@@ -132,7 +132,7 @@ Project2_ecommerce-sales-analysis/
 Install dependencies:
 
 ```bash
-pip install numpy pandas matplotlib seaborn openpyxl jupyter
+pip install -r requirements.txt
 ```
 
 ## Author
