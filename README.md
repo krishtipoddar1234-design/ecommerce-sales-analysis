@@ -63,6 +63,52 @@ This segmentation helps identify valuable customers and opportunities to improve
 - Investigate unusually large transactions.
 - Encourage repeat purchases through personalised promotions.
 
+## Data Visualizations
+
+### 1. Monthly Revenue Trend
+
+![Monthly Revenue](images/monthly_revenue.png)
+
+### 2. Top 10 Countries by Revenue
+
+![Top Countries](images/top_countries.png)
+
+### 3. Top 10 Products by Quantity Sold
+
+![Top Products](images/top_products.png)
+
+### 4. Daily Revenue Analysis
+
+![Daily Revenue](images/daily_revenue.png)
+
+### 5. Hourly Order Analysis
+
+![Hourly Orders](images/hourly_orders.png)
+
+### 6. Revenue Distribution
+
+![Revenue Distribution](images/revenue_distribution.png)
+
+### 7. Revenue Boxplot
+
+![Revenue Boxplot](images/revenue_boxplot.png)
+
+### 8. Quantity vs Unit Price
+
+![Quantity vs Price](images/quantity_vs_price.png)
+
+### 9. Monthly Revenue Heatmap
+
+![Monthly Heatmap](images/monthly_heatmap.png)
+
+### 10. Customer Spending Distribution
+
+![Customer Spending](images/customer_spending.png)
+
+### 11. Customer Segmentation
+
+![Customer Segmentation](images/customer_segmentation.png)
+
 ## Project Structure
 
 ```text
