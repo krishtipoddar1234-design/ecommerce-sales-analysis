@@ -44,6 +44,32 @@ The objective is to extract meaningful business insights using Python and data a
 - The United Kingdom generated the highest revenue.
 - November 2011 was the highest-revenue month.
 
+## Statistical Analysis
+
+Statistical techniques were used to understand transaction revenue patterns and investigate differences between UK and non-UK sales.
+
+### Key Statistical Findings
+
+- **Mean Revenue:** £20.28 per sales record.
+- **Median Revenue:** £9.92 per sales record.
+- **Skewness:** 504.23, indicating an extremely right-skewed distribution.
+- **Outlier Detection:** 42,624 sales records identified using the IQR method.
+- **Correlation:** Quantity and UnitPrice have a negligible linear correlation (-0.0038).
+- **Hypothesis Testing:** Welch's independent two-sample t-test identified a statistically significant difference in mean revenue between UK and non-UK sales records (p-value < 0.05).
+
+### UK vs Non-UK Mean Revenue
+
+| Country Group  | Mean Revenue |
+| -------------- | -----------: |
+| United Kingdom |       £18.75 |
+| Non-UK         |       £36.54 |
+
+Non-UK sales records have approximately 94.84% higher mean revenue per sales line than UK sales records.
+
+![UK vs Non-UK Mean Revenue](images/uk_vs_nonuk_mean_revenue.png)
+
+**Note:** These averages represent individual sales records, not complete orders. Statistical significance does not necessarily imply business importance.
+
 ## Customer Segmentation
 
 Customers were divided into four groups using median revenue and order frequency:
